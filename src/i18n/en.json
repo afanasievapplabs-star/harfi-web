@@ -1,0 +1,237 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "name": "English",
+  "meta": {
+    "title": "Harfi — English from zero, in your language",
+    "description": "Harfi teaches English from the very first letter for speakers of Arabic, Persian, Urdu and Bengali: letters you trace with a finger, sounds, words, short dialogues and an AI tutor."
+  },
+  "nav": {
+    "home": "Home",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "language": "Language",
+    "back": "Back to home"
+  },
+  "home": {
+    "tagline": "English from zero — in your own language",
+    "subtitle": "Harfi starts with the alphabet and takes you to your first conversations. Everything is explained in Arabic, Persian, Urdu or Bengali, and Harfi the chick cheers you on.",
+    "features": [
+      {
+        "icon": "✍️",
+        "title": "Letters under your finger",
+        "text": "Trace every English letter on the screen, hear its sound and meet your first words."
+      },
+      {
+        "icon": "🎧",
+        "title": "Listen and say it",
+        "text": "Short exercises with pictures and audio. Say a word aloud and see which sounds came out well."
+      },
+      {
+        "icon": "💬",
+        "title": "Practise real situations",
+        "text": "Order tea in a café or ask for directions with the AI tutor, who explains everything in your language."
+      },
+      {
+        "icon": "🔁",
+        "title": "Remember for good",
+        "text": "Practice brings back the words you are about to forget, a few minutes a day."
+      }
+    ],
+    "googlePlay": "Get it on Google Play",
+    "appStore": "Download on the App Store",
+    "redirectAndroid": "Opening Google Play…",
+    "redirectIos": "Opening the App Store…",
+    "privacyNote": "Your progress stays on your phone. No account needed."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "effective": "Effective date: 8 December 2026",
+    "intro": "This policy explains what data the Harfi app uses, where it goes and what control you have. Harfi has no accounts and keeps your learning progress on your device.",
+    "sections": [
+      {
+        "h": "1. Who we are",
+        "blocks": [
+          { "p": "Harfi is a mobile app for learning English from zero. Some features — pronunciation scoring, voice input and the tutor — use artificial intelligence (AI). The app is published by {controller} (\"we\", \"us\"), who is responsible for your data under this policy." },
+          { "p": "Contact: <a href=\"mailto:{email}\">{email}</a>." }
+        ]
+      },
+      {
+        "h": "2. Data stored on your device",
+        "blocks": [
+          { "p": "The following data is stored only on your phone, in the app's private storage:" },
+          { "ul": [
+            "<strong>Your settings:</strong> app language, how well you know English letters, theme, sound effects and, if you enter it, the name the app uses to greet you.",
+            "<strong>Your learning progress:</strong> completed lessons, mistakes, words to practise and your daily streak.",
+            "<strong>Reminders</strong>, if you turn them on: whether they are on and their time. Your phone schedules them itself; no server sends them.",
+            "<strong>Cached audio</strong> of the tutor's replies, so they do not have to be downloaded again."
+          ] },
+          { "p": "We do not have a copy of this data. It is deleted when you reset progress in the app or uninstall it." }
+        ]
+      },
+      {
+        "h": "3. Data sent to AI services",
+        "blocks": [
+          { "p": "Most of Harfi works offline. Data leaves your phone only when you use one of these features, and only for that request:" },
+          { "ul": [
+            "<strong>Pronunciation scoring:</strong> a voice recording of up to 5 seconds and the English word you are practising.",
+            "<strong>Voice input in the tutor:</strong> a short voice recording, to turn your speech into text.",
+            "<strong>The AI tutor:</strong> your messages in the conversation, the app language, your level, the scenario and a short list of English words you have already learned, so the tutor uses words you know.",
+            "<strong>Spoken replies:</strong> the English text of the tutor's reply, to turn it into audio."
+          ] },
+          { "p": "The app sends this to our server, which forwards it to Google: recordings, messages and words to the Gemini API, and reply texts to Google Cloud Text-to-Speech. Google processes the data to produce the result under its API terms and privacy policy and may keep it temporarily for abuse monitoring as described there." },
+          { "p": "Our server runs on Google Firebase (Cloud Functions). It does not store your recordings or messages after the request is complete. It keeps short technical logs (type of request, its length and cost, without content) and, in Cloud Firestore, a daily request counter for your installation that is used for free limits and expires automatically." },
+          { "p": "Every request carries a random installation identifier created by the app. It is not linked to your name, phone number or email — the app does not collect them. The microphone is used only while you hold or tap the record button, and only after you allow it." }
+        ]
+      },
+      {
+        "h": "4. Subscriptions",
+        "blocks": [
+          { "p": "Harfi Premium is sold through Google Play or the App Store. Payment is handled entirely by Google or Apple; we never receive your card or payment details." },
+          { "p": "We use RevenueCat to confirm purchases. RevenueCat receives the purchase receipt from the store and the random installation identifier, and tells the app and our server whether Premium is active. It processes this data under its own privacy policy." }
+        ]
+      },
+      {
+        "h": "5. App diagnostics and usage statistics",
+        "blocks": [
+          { "p": "We use Google Firebase services to keep the app working and to improve it:" },
+          { "ul": [
+            "<strong>Firebase Crashlytics</strong> — crash reports: device model, operating system version, app version, the technical details of the crash and a random installation identifier.",
+            "<strong>Google Analytics for Firebase</strong> — anonymous usage statistics, such as which lessons are opened and finished, linked to a random app instance identifier. Collection of the advertising ID is turned off."
+          ] },
+          { "p": "These services do not receive your recordings, tutor messages or name. Crash reports are kept for up to 90 days; usage statistics for no longer than 14 months." }
+        ]
+      },
+      {
+        "h": "6. What we do not do",
+        "blocks": [
+          { "ul": [
+            "We do not sell your data or share it for advertising.",
+            "We do not show ads.",
+            "We do not create accounts or ask for your email or phone number.",
+            "We do not use your location or contacts.",
+            "We do not keep your voice recordings."
+          ] }
+        ]
+      },
+      {
+        "h": "7. Legal basis",
+        "blocks": [
+          { "p": "Where data protection laws such as the GDPR apply, we process the data sent to AI services because it is necessary to provide the feature you asked for, and purchase data to provide the subscription you bought. Diagnostics and usage statistics are processed on the basis of our legitimate interest in a stable, working app." }
+        ]
+      },
+      {
+        "h": "8. Your choices and rights",
+        "blocks": [
+          { "ul": [
+            "You can learn without the AI features: letters, lessons and practice work offline.",
+            "You can turn off microphone access in your phone's settings at any time.",
+            "You can delete all of your data by uninstalling the app.",
+            "You can ask us about the data we process, or ask us to delete diagnostics linked to your installation, by writing to <a href=\"mailto:{email}\">{email}</a>. We reply within 30 days."
+          ] },
+          { "p": "If you live in the EU/EEA or the UK, you also have the right to lodge a complaint with your local data protection authority." }
+        ]
+      },
+      {
+        "h": "9. Children",
+        "blocks": [
+          { "p": "Harfi is intended for people aged 13 and over and is not directed at children under 13. We do not knowingly process data of children under 13. If you believe a child has used the AI features, write to us and we will delete what we can." }
+        ]
+      },
+      {
+        "h": "10. Security",
+        "blocks": [
+          { "p": "Data is sent over encrypted connections (HTTPS). AI keys are kept on our server and never in the app. Data on your device is protected by your phone's security; keep your phone locked." }
+        ]
+      },
+      {
+        "h": "11. Changes to this policy",
+        "blocks": [
+          { "p": "If we change how the app uses data, we will update this page and the date above, and show a notice in the app for significant changes." }
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "effective": "Effective date: 8 December 2026",
+    "intro": "These terms apply when you use the Harfi app. We have tried to keep them short and clear.",
+    "sections": [
+      {
+        "h": "1. Accepting these terms",
+        "blocks": [
+          { "p": "By downloading or using Harfi you agree to these terms and to our <a href=\"{privacyUrl}\">Privacy Policy</a>. If you do not agree, please do not use the app." }
+        ]
+      },
+      {
+        "h": "2. What Harfi is",
+        "blocks": [
+          { "p": "Harfi is an app for learning English from zero to the first steps of level A1. It includes lessons, exercises, practice and AI features: pronunciation scoring and a tutor for role-play conversations." },
+          { "p": "AI can make mistakes. Pronunciation scores are approximate, and the tutor's replies and corrections may sometimes be inaccurate. We cannot promise any particular learning result: it depends on how much you practise." }
+        ]
+      },
+      {
+        "h": "3. Who can use Harfi",
+        "blocks": [
+          { "p": "You must be at least 13 years old to use the app. If you are under 18, ask a parent or guardian before making a purchase." }
+        ]
+      },
+      {
+        "h": "4. Free part and Premium",
+        "blocks": [
+          { "p": "The alphabet and phonics are free, with a daily limit on pronunciation scoring and one free tutor scenario. Harfi Premium unlocks the rest of the course, unlimited pronunciation scoring with a breakdown by sound, and all tutor scenarios." },
+          { "ul": [
+            "Premium is a subscription (weekly, monthly or yearly). The price is shown in the app and in the store before you buy, in your local currency.",
+            "The subscription renews automatically at the end of each period and is charged to your Google Play or App Store account unless you cancel at least 24 hours before the period ends.",
+            "If a free trial is offered, it turns into a paid subscription when it ends unless you cancel before then.",
+            "You can manage or cancel the subscription in your Google Play or App Store account settings. Deleting the app does not cancel it.",
+            "Refunds are handled by Google or Apple under their rules."
+          ] },
+          { "p": "We may change what is included in the free part and in Premium, or change prices; price changes never apply to a period you have already paid for, and the store will tell you about them in advance." }
+        ]
+      },
+      {
+        "h": "5. Acceptable use",
+        "blocks": [
+          { "p": "Use the tutor for learning English. Do not send offensive, illegal or harmful content, do not try to break, overload or reverse-engineer the app or our server, and do not automate requests. We may limit the number of AI requests per day and block abusive use." }
+        ]
+      },
+      {
+        "h": "6. Intellectual property",
+        "blocks": [
+          { "p": "The Harfi name, the chick character, the lessons, illustrations, design and code belong to us. You may not copy or distribute them without our written permission." }
+        ]
+      },
+      {
+        "h": "7. No warranty",
+        "blocks": [
+          { "p": "The app is provided \"as is\". We do our best to keep it accurate and available, but we do not guarantee that it is free of errors or that the AI features will always work without interruption." }
+        ]
+      },
+      {
+        "h": "8. Limitation of liability",
+        "blocks": [
+          { "p": "To the extent permitted by law, we are not liable for indirect or consequential damages arising from the use of the app. Nothing in these terms limits rights you have under mandatory consumer protection law." }
+        ]
+      },
+      {
+        "h": "9. Ending use",
+        "blocks": [
+          { "p": "You can stop using Harfi at any time and delete all of your data by uninstalling the app; remember to cancel your subscription in the store. We may stop providing the app or parts of it." }
+        ]
+      },
+      {
+        "h": "10. Changes and governing law",
+        "blocks": [
+          { "p": "We may update these terms; the date above shows the latest version, and we will notify you in the app about significant changes. These terms are governed by the laws of Ukraine, without depriving you of the protection of mandatory laws of the country where you live." }
+        ]
+      },
+      {
+        "h": "11. Contact",
+        "blocks": [
+          { "p": "{controller} · <a href=\"mailto:{email}\">{email}</a>" }
+        ]
+      }
+    ]
+  }
+}

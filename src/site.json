@@ -1,0 +1,17 @@
+{
+  "baseUrl": "https://afanasiev-app-labs.github.io/harfi-web/",
+  "controller": "Artem Afanasiev (Ukraine)",
+  "email": "afanasiev.app.labs@gmail.com",
+  "storeLinks": {
+    "googlePlay": "#",
+    "appStore": "#"
+  },
+  "languages": [
+    { "code": "en", "dir": "", "htmlLang": "en" },
+    { "code": "ar", "dir": "ar", "htmlLang": "ar" },
+    { "code": "fa", "dir": "fa", "htmlLang": "fa" },
+    { "code": "ur", "dir": "ur", "htmlLang": "ur" },
+    { "code": "bn", "dir": "bn", "htmlLang": "bn" },
+    { "code": "uk", "dir": "uk", "htmlLang": "uk" }
+  ]
+}

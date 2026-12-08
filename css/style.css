@@ -1,0 +1,303 @@
+/* Harfi site — the same palette and fonts as the app: sunny yellow, dark brown ink, orange accent.
+   Each language gets the app's font and line height: Andika for English, Noto Sans Arabic, Vazirmatn (fa),
+   Noto Nastaliq Urdu, Noto Sans Bengali. A browser downloads only the fonts a page actually uses. */
+
+@font-face { font-family: "Andika"; src: url("../fonts/andika_regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Andika"; src: url("../fonts/andika_bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Sans Arabic"; src: url("../fonts/noto_sans_arabic.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Vazirmatn"; src: url("../fonts/vazirmatn.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Noto Nastaliq Urdu"; src: url("../fonts/noto_nastaliq_urdu.ttf") format("truetype"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Noto Sans Bengali"; src: url("../fonts/noto_sans_bengali.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --bg: #FFFBEA;
+  --surface: #FFFFFF;
+  --text: #1F2937;
+  --text-secondary: #4B5563;
+  --border: #ECEAE4;
+  --accent: #FFC800;
+  --on-accent: #3B2A00;
+  --accent-strong: #7A4F00;
+  --accent-subtle: #FFF3B8;
+  --shadow: 0 2px 10px rgba(59, 42, 0, 0.07);
+  --radius: 20px;
+  --font: "Andika", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  --line: 1.6;
+  --line-heading: 1.15;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1C1C1E;
+    --surface: #2A2A2D;
+    --text: #F2F2F4;
+    --text-secondary: #D0D0D5;
+    --border: #46464A;
+    --accent-strong: #FFD34D;
+    --accent-subtle: #4A3900;
+    --shadow: none;
+  }
+}
+
+/* Language-specific type, as in the app's tokens (heading / text line height). */
+:lang(uk) { --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif; }
+:lang(ar) { --font: "Noto Sans Arabic", Tahoma, sans-serif; --line: 1.6; --line-heading: 1.4; }
+:lang(fa) { --font: "Vazirmatn", Tahoma, sans-serif; --line: 1.7; --line-heading: 1.5; }
+:lang(ur) { --font: "Noto Nastaliq Urdu", "Noto Sans Arabic", serif; --line: 2.1; --line-heading: 1.9; }
+:lang(bn) { --font: "Noto Sans Bengali", sans-serif; --line: 1.6; --line-heading: 1.4; }
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: var(--line);
+  color: var(--text);
+  background: var(--bg);
+}
+
+a { color: var(--accent-strong); }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;
+}
+
+/* Top bar */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px 20px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-family: "Andika", sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.brand img { border-radius: 9px; }
+
+.lang-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-secondary);
+}
+
+.lang-picker select {
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+/* Home */
+.home {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 8px 20px 24px;
+}
+
+.hero {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 16px 0 32px;
+}
+
+.hero-mascot {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: clamp(30px, 6vw, 44px);
+  line-height: var(--line-heading);
+  margin: 0 0 16px;
+}
+
+.lead {
+  font-size: 18px;
+  color: var(--text-secondary);
+  margin: 0 0 28px;
+}
+
+.store-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.store-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  min-width: 220px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.4;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.store-button:hover { transform: translateY(-1px); }
+.store-button:active { opacity: 0.85; }
+.store-button.google-play { background: var(--accent); color: var(--on-accent); box-shadow: 0 8px 24px rgba(201, 151, 0, 0.35); }
+.store-button.app-store { background: #3B2A00; color: #FFFFFF; }
+
+@media (prefers-color-scheme: dark) {
+  .store-button.app-store { background: #FFFFFF; color: #3B2A00; }
+}
+
+.redirect-note {
+  min-height: 22px;
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.feature {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 20px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.feature-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--accent-subtle);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.feature h3 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: var(--line-heading);
+}
+
+.feature p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+.privacy-note {
+  text-align: center;
+  margin: 28px 0 0;
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+/* Legal pages */
+.legal {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 8px 20px 24px;
+}
+
+.legal h1 { font-size: clamp(28px, 5vw, 36px); margin-bottom: 8px; }
+
+.legal .effective { color: var(--text-secondary); margin: 0 0 20px; font-size: 14px; }
+
+.legal .intro {
+  padding: 16px 20px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin: 0 0 24px;
+}
+
+.legal section { margin: 0 0 24px; }
+
+.legal h2 { font-size: 20px; font-weight: 700; margin: 0 0 8px; line-height: var(--line-heading); }
+
+.legal p, .legal li { font-size: 16px; }
+
+.legal ul { padding-inline-start: 22px; margin: 8px 0; }
+
+.legal li { margin: 6px 0; }
+
+.back-link {
+  display: inline-block;
+  margin: 8px 0 20px;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+/* Footer */
+.footer {
+  max-width: 960px;
+  margin: 24px auto 0;
+  padding: 24px 20px 40px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 20px;
+  margin-bottom: 8px;
+}
+
+.footer a { color: var(--text-secondary); }
+
+/* Email addresses stay left-to-right inside right-to-left text. */
+a[href^="mailto:"] { unicode-bidi: isolate; direction: ltr; }
+
+/* Right-to-left languages */
+[dir="rtl"] .feature { text-align: right; }
+
+/* Nastaliq is tall and reads smaller at the same size. */
+:lang(ur) body { font-size: 17px; }
+:lang(ur) h1 { font-size: clamp(26px, 5vw, 38px); }

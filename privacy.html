@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Harfi</title>
+  <meta name="description" content="This policy explains what data the Harfi app uses, where it goes and what control you have. Harfi has no accounts and keeps your learning progress on your device." />
+  <meta name="theme-color" content="#FFF8E1" />
+  <link rel="icon" href="img/logo.png" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+  <link rel="canonical" href="https://afanasiev-app-labs.github.io/harfi-web/privacy.html" />
+  <link rel="alternate" hreflang="en" href="https://afanasiev-app-labs.github.io/harfi-web/privacy.html" />
+  <link rel="alternate" hreflang="ar" href="https://afanasiev-app-labs.github.io/harfi-web/ar/privacy.html" />
+  <link rel="alternate" hreflang="fa" href="https://afanasiev-app-labs.github.io/harfi-web/fa/privacy.html" />
+  <link rel="alternate" hreflang="ur" href="https://afanasiev-app-labs.github.io/harfi-web/ur/privacy.html" />
+  <link rel="alternate" hreflang="bn" href="https://afanasiev-app-labs.github.io/harfi-web/bn/privacy.html" />
+  <link rel="alternate" hreflang="uk" href="https://afanasiev-app-labs.github.io/harfi-web/uk/privacy.html" />
+  <link rel="alternate" hreflang="x-default" href="https://afanasiev-app-labs.github.io/harfi-web/privacy.html" />
+  <link rel="stylesheet" href="css/style.css?v=9617d0e1" />
+</head>
+<body data-page="privacy" data-lang="en" data-root="">
+  <header class="topbar">
+    <a class="brand" href="./"><img src="img/logo.png" alt="" width="32" height="32" /><span>Harfi</span></a>
+    <label class="lang-picker"><span class="sr-only">Language</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <select id="lang-select"><option value="privacy.html" data-lang="en" selected>English</option><option value="ar/privacy.html" data-lang="ar">العربية</option><option value="fa/privacy.html" data-lang="fa">فارسی</option><option value="ur/privacy.html" data-lang="ur">اردو</option><option value="bn/privacy.html" data-lang="bn">বাংলা</option><option value="uk/privacy.html" data-lang="uk">Українська</option></select></label>
+  </header>
+  <main class="legal">
+    <a class="back-link" href="./">← Back to home</a>
+    <h1>Privacy Policy</h1>
+    <p class="effective">Effective date: 8 December 2026</p>
+    <p class="intro">This policy explains what data the Harfi app uses, where it goes and what control you have. Harfi has no accounts and keeps your learning progress on your device.</p>
+      <section>
+        <h2>1. Who we are</h2>
+        <p>Harfi is a mobile app for learning English from zero. Some features — pronunciation scoring, voice input and the tutor — use artificial intelligence (AI). The app is published by Artem Afanasiev (Ukraine) ("we", "us"), who is responsible for your data under this policy.</p>
+        <p>Contact: <a href="mailto:afanasiev.app.labs@gmail.com">afanasiev.app.labs@gmail.com</a>.</p>
+      </section>
+      <section>
+        <h2>2. Data stored on your device</h2>
+        <p>The following data is stored only on your phone, in the app's private storage:</p>
+        <ul><li><strong>Your settings:</strong> app language, how well you know English letters, theme, sound effects and, if you enter it, the name the app uses to greet you.</li><li><strong>Your learning progress:</strong> completed lessons, mistakes, words to practise and your daily streak.</li><li><strong>Reminders</strong>, if you turn them on: whether they are on and their time. Your phone schedules them itself; no server sends them.</li><li><strong>Cached audio</strong> of the tutor's replies, so they do not have to be downloaded again.</li></ul>
+        <p>We do not have a copy of this data. It is deleted when you reset progress in the app or uninstall it.</p>
+      </section>
+      <section>
+        <h2>3. Data sent to AI services</h2>
+        <p>Most of Harfi works offline. Data leaves your phone only when you use one of these features, and only for that request:</p>
+        <ul><li><strong>Pronunciation scoring:</strong> a voice recording of up to 5 seconds and the English word you are practising.</li><li><strong>Voice input in the tutor:</strong> a short voice recording, to turn your speech into text.</li><li><strong>The AI tutor:</strong> your messages in the conversation, the app language, your level, the scenario and a short list of English words you have already learned, so the tutor uses words you know.</li><li><strong>Spoken replies:</strong> the English text of the tutor's reply, to turn it into audio.</li></ul>
+        <p>The app sends this to our server, which forwards it to Google: recordings, messages and words to the Gemini API, and reply texts to Google Cloud Text-to-Speech. Google processes the data to produce the result under its API terms and privacy policy and may keep it temporarily for abuse monitoring as described there.</p>
+        <p>Our server runs on Google Firebase (Cloud Functions). It does not store your recordings or messages after the request is complete. It keeps short technical logs (type of request, its length and cost, without content) and, in Cloud Firestore, a daily request counter for your installation that is used for free limits and expires automatically.</p>
+        <p>Every request carries a random installation identifier created by the app. It is not linked to your name, phone number or email — the app does not collect them. The microphone is used only while you hold or tap the record button, and only after you allow it.</p>
+      </section>
+      <section>
+        <h2>4. Subscriptions</h2>
+        <p>Harfi Premium is sold through Google Play or the App Store. Payment is handled entirely by Google or Apple; we never receive your card or payment details.</p>
+        <p>We use RevenueCat to confirm purchases. RevenueCat receives the purchase receipt from the store and the random installation identifier, and tells the app and our server whether Premium is active. It processes this data under its own privacy policy.</p>
+      </section>
+      <section>
+        <h2>5. App diagnostics and usage statistics</h2>
+        <p>We use Google Firebase services to keep the app working and to improve it:</p>
+        <ul><li><strong>Firebase Crashlytics</strong> — crash reports: device model, operating system version, app version, the technical details of the crash and a random installation identifier.</li><li><strong>Google Analytics for Firebase</strong> — anonymous usage statistics, such as which lessons are opened and finished, linked to a random app instance identifier. Collection of the advertising ID is turned off.</li></ul>
+        <p>These services do not receive your recordings, tutor messages or name. Crash reports are kept for up to 90 days; usage statistics for no longer than 14 months.</p>
+      </section>
+      <section>
+        <h2>6. What we do not do</h2>
+        <ul><li>We do not sell your data or share it for advertising.</li><li>We do not show ads.</li><li>We do not create accounts or ask for your email or phone number.</li><li>We do not use your location or contacts.</li><li>We do not keep your voice recordings.</li></ul>
+      </section>
+      <section>
+        <h2>7. Legal basis</h2>
+        <p>Where data protection laws such as the GDPR apply, we process the data sent to AI services because it is necessary to provide the feature you asked for, and purchase data to provide the subscription you bought. Diagnostics and usage statistics are processed on the basis of our legitimate interest in a stable, working app.</p>
+      </section>
+      <section>
+        <h2>8. Your choices and rights</h2>
+        <ul><li>You can learn without the AI features: letters, lessons and practice work offline.</li><li>You can turn off microphone access in your phone's settings at any time.</li><li>You can delete all of your data by uninstalling the app.</li><li>You can ask us about the data we process, or ask us to delete diagnostics linked to your installation, by writing to <a href="mailto:afanasiev.app.labs@gmail.com">afanasiev.app.labs@gmail.com</a>. We reply within 30 days.</li></ul>
+        <p>If you live in the EU/EEA or the UK, you also have the right to lodge a complaint with your local data protection authority.</p>
+      </section>
+      <section>
+        <h2>9. Children</h2>
+        <p>Harfi is intended for people aged 13 and over and is not directed at children under 13. We do not knowingly process data of children under 13. If you believe a child has used the AI features, write to us and we will delete what we can.</p>
+      </section>
+      <section>
+        <h2>10. Security</h2>
+        <p>Data is sent over encrypted connections (HTTPS). AI keys are kept on our server and never in the app. Data on your device is protected by your phone's security; keep your phone locked.</p>
+      </section>
+      <section>
+        <h2>11. Changes to this policy</h2>
+        <p>If we change how the app uses data, we will update this page and the date above, and show a notice in the app for significant changes.</p>
+      </section>
+  </main>
+  <footer class="footer">
+    <nav>
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </nav>
+    <p>© 2026 Harfi · <a href="mailto:afanasiev.app.labs@gmail.com">afanasiev.app.labs@gmail.com</a></p>
+  </footer>
+  <script>window.HARFI = {"languages":[{"code":"en","dir":""},{"code":"ar","dir":"ar"},{"code":"fa","dir":"fa"},{"code":"ur","dir":"ur"},{"code":"bn","dir":"bn"},{"code":"uk","dir":"uk"}],"storeLinks":{"googlePlay":"#","appStore":"#"},"redirectAndroid":"Opening Google Play…","redirectIos":"Opening the App Store…"};</script>
+  <script src="js/site.js?v=22d6612c"></script>
+</body>
+</html>
