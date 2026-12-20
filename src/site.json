@@ -3,8 +3,8 @@
   "controller": "Artem Afanasiev (Ukraine)",
   "email": "afanasiev.app.labs@gmail.com",
   "storeLinks": {
-    "googlePlay": "#",
-    "appStore": "#"
+    "googlePlay": "https://play.google.com/store/apps/details?id=io.afanasiev.harfi",
+    "appStore": "https://apps.apple.com/app/id6846854086"
   },
   "languages": [
     { "code": "en", "dir": "", "htmlLang": "en" },
